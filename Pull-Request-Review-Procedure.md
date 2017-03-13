@@ -21,11 +21,6 @@ It is important that approval for merging the PR is done on the comment thread, 
 
 #IRISpy GitHub Groups
 
-This document has already referred to two IRISpy groups, namely 'developers' and 'maintainers' there is also a third primary IRISpy group 'owners'.
-
-## IRISpy owners
-The IRISpy owners group is the group of people who have total control over the IRISpy GitHub organisation.
-
 ## IRISpy Maintainers
 This is the group of people who have push access to the main IRISpy repos. The membership of this group shall generally be made up of people who have demonstrated themselves to be active and trustworthy contributors to the project.
 

@@ -1,3 +1,5 @@
+## SJI Object
+
 ## Raster Object
 ### Coordinates Systems
 A data for a given IRIS spectral window is 3D data cube with the following dimensions: spectral, slit, raster.  Each dimension can be described by one or more coordinate systems.

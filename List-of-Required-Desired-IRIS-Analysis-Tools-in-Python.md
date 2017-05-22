@@ -30,11 +30,9 @@ The data attribute should have the follow capabilities.
 ## IRISpy Functionalities and Use Cases
 ### Combine an IRIS dataset with AIA/HMI
 [From Tiago]
-Overall, the simple (and common) action of comparing IRIS with AIA/HMI
-requires several things:
-* Downloading appropriate AIA/HMI data. The IDL tool IRIS_getAIAdata
-gets an SSW cutout request and writes the data into an IRIS level 2
-formatted file, to make the comparison easier.
+
+Overall, the simple (and common) action of comparing IRIS with AIA/HMI requires several things:
+* Downloading appropriate AIA/HMI data. The IDL tool IRIS_getAIAdata gets an SSW cutout request and writes the data into an IRIS level 2 formatted file, to make the comparison easier.
 
 The plan is to have such files available for ALL IRIS observations within the next few months. This means that we do not need to spend any time on translating IRIS_GetAIAdata into python. We will also have the “AIA cutout” for all IRIS OBS pre-made, so if folks want to go the AIA/HMI lev1.5 route, that is also a possibility.
 * Co-aligning AIA with IRIS.
@@ -45,6 +43,7 @@ Is it possible to just save the AIA into the python equivalent of IDL-save files
 
 ### Combine IRIS observations with external datasets
 [From Tiago]
+
 This a more general case of Combining with AIA/HMI. It should be outside the scope of IRISpy or SunPy to align and calibrate the data from external observatories (or simulations). But there should be a mechanism to combine these with IRIS data, with many points to consider, e.g.:
 * Detailed co-alignment (crucial for high-resolution telescopes)
 * Should the external data be saved in an IRIS-like data file or kept on their own (but standard e.g. with a FITS header)?

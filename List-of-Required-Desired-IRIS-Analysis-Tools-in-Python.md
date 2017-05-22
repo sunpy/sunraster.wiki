@@ -40,6 +40,7 @@ The plan is to have such files available for ALL IRIS observations within the ne
 * Co-aligning AIA with IRIS.
 * Interpolating AIA/HMI for the position of the IRIS slit.
 * Saving the AIA data into an intermediate file for quick comparison later.
+
 Is it possible to just save the AIA into the python equivalent of IDL-save files? In other words, is it necessary to write these intermediate products into their own FITS files (which may be more work than really necessary?)?
 
 ### Combine IRIS observations with external datasets
@@ -48,6 +49,7 @@ This a more general case of Combining with AIA/HMI. It should be outside the sco
 * Detailed co-alignment (crucial for high-resolution telescopes)
 * Should the external data be saved in an IRIS-like data file or kept on their own (but standard e.g. with a FITS header)?
 * Should the two datasets be converted into the same sizes (resolution, cadence, field of view etc.) or kept in the original?
+
 As a simplistic approach to combining datasets, what I have done is to
 use IRIS level 3 files and use extended wavelength windows to represent
 different sources. For example, have the following wavelength windows:
@@ -60,6 +62,7 @@ different sources. For example, have the following wavelength windows:
 * 304 from AIA
 * 171 from AIA
 * ..
+
 Note that this example combines "spectral imaging" data with filtergram data. With modern instrumentation I think this will be quite common, in particular in the age of DKIST. However, forcing all the data into the same file means many tradeoffs because they will need to have the same (x, y, t) pixel correspondence. This is essential for performance, but means one should decide on which dataset "adjusts" to the other:
 * keep common denominator cadence or interpolate one instrument in time to keep the higher cadence of another?
 * Should data be upscaled/downscaled to the resolution of IRIS or vice-versa?

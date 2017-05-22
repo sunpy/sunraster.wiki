@@ -28,8 +28,8 @@ The data attribute should have the follow capabilities.
 * Select regions of interest based on boolean criteria and apply to all spectral windows simultaneously.  The exception to this is any selection based on the spectral dimension which is not common across spectral windows.
 
 ## IRISpy Functionalities and Use Cases
-[From Tiago]
 ### Combine an IRIS dataset with AIA/HMI
+[From Tiago]
 Overall, the simple (and common) action of comparing IRIS with AIA/HMI
 requires several things:
 * Downloading appropriate AIA/HMI data. The IDL tool IRIS_getAIAdata
@@ -43,6 +43,7 @@ The plan is to have such files available for ALL IRIS observations within the ne
 Is it possible to just save the AIA into the python equivalent of IDL-save files? In other words, is it necessary to write these intermediate products into their own FITS files (which may be more work than really necessary?)?
 
 ### Combine IRIS observations with external datasets
+[From Tiago]
 This a more general case of Combining with AIA/HMI. It should be outside the scope of IRISpy or SunPy to align and calibrate the data from external observatories (or simulations). But there should be a mechanism to combine these with IRIS data, with many points to consider, e.g.:
 * Detailed co-alignment (crucial for high-resolution telescopes)
 * Should the external data be saved in an IRIS-like data file or kept on their own (but standard e.g. with a FITS header)?

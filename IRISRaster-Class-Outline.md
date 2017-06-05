@@ -14,4 +14,4 @@ This wiki outlines a certain general plan of how and IRISRaster class should be 
 
 ## Longer Term Development Tasks
 * Repeat above tasks for two scans.
-* This will probably require slicing and indexing functionality to be developed so the exposures in different cubes can be accessed either be scan number and raster position, or simple by exposure number.
+* This will probably require slicing and indexing functionality to be developed so the exposures in different cubes can be accessed either by scan number and raster position, or simple by exposure number.

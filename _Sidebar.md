@@ -2,3 +2,4 @@
 * [Developer Standards](https://github.com/sunpy/irispy/wiki/Developer-Standards)
 * [Pull Request Review Procedure](https://github.com/sunpy/irispy/wiki/Pull-Request-Review-Procedure)
 * [Minutes IRISpy Telecons](https://github.com/sunpy/irispy/wiki/IRISpy-Telecon-Minutes)
+* [List of Required or Desired IRIS Analysis Tools in Python](https://github.com/sunpy/irispy/wiki/List-of-Required-or-Desired-IRIS-Analysis-Tools-in-Python)

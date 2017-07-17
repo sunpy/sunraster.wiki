@@ -76,3 +76,8 @@ Lijia's suggestions based on the [User Guide to Data Analysis](http://iris.lmsal
 * rest wavelength calibration
 * density calculation
 * quick look tool like iris_xfiles
+
+[From Shelbe]
+Overlay of HEK data:
+A nice to have feature, perhaps in movie tools, would be a hek query to pull start/stop times, descriptions and the bound box for solar events occurring in the SJICube.
+https://www.lmsal.com/isolsearch

@@ -11,7 +11,7 @@ From command line in any directory, do:
 The first line opens a conda channel so that sunpy and its dependencies can be installed.  The second line creates the irispy-dev conda environment with a list of dependencies.  The final line activates, or puts us into the new enviroment.
 
 ## 2. Remove the Stable Version of SunPy
-We installed the stable version of SunPy through conda to get all its dependencies.  However we want to replace the stable version with the "bleeding edge" version.  The first step is to remove this stable SunPy version.
+We installed the stable version of SunPy through conda to get all its dependencies.  However we want to replace the stable version with the development version.  The first step is to remove this stable SunPy version.
 From the command line in any directory, do
 
 ```$ conda remove sunpy```

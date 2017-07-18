@@ -1,5 +1,5 @@
 # Development Version
-This page outlines how to install the development version of IRISpy.  IRISpy currently relies the development versions of two other repositories (repos), sunpycube and sunpy.  To install these packages, their dependencies and IRISpy itself we will use a combination of conda, conda environments, pip and git.  We will assume these are all installed on your current system.
+This page outlines how to install the development version of IRISpy.  IRISpy currently relies the development versions of two other repositories (repos), [sunpycube](https://github.com/sunpy/cube) and [sunpy](https://github.com/sunpy/sunpy).  To install these packages, their dependencies and IRISpy itself we will use a combination of conda, conda environments, pip and git.  We will assume these are all installed on your current system.
 
 ## 1. Create Conda Environment: irispy-dev
 From command line in any directory, do:
@@ -11,7 +11,8 @@ From command line in any directory, do:
 The first line opens a conda channel so that sunpy and its dependencies can be installed.  The second line creates the irispy-dev conda environment with a list of dependencies.  The final line activates, or puts us into the new enviroment.
 
 ## 2. Remove the Stable Version of SunPy
-We installed the stable version of SunPy through conda to get all its dependencies.  However we want to replace the stable version with the development version.  The first step is to remove this stable SunPy version.  CAUTION: Make sure you are in (have activated) the irispy-dev conda environment otherwise the next step will remove sunpy from the wrong conda environment.  
+We installed the stable version of SunPy through conda to get all its dependencies.  However we want to replace the stable version with the development version.  The first step is to remove this stable SunPy version.  
+**CAUTION:** Make sure you are in (have activated) the irispy-dev conda environment otherwise the next step will remove sunpy from the wrong conda environment.  
 From the command line in any directory, do
 
 ```$ conda remove sunpy```
@@ -31,11 +32,9 @@ If you already have these repos cloned, make sure they are up-to-date but by pul
 ```$ cd ~/github_repos/sunpy_dev```  
 ```$ git pull origin master```
 
-assuming that master is the remote pointing to the main sunpy repo, i.e. https://github.com/sunpy/sunpy.git.  The same should be done for sunpycube and irispy. To determine what the correct remote name is, do
+assuming that master is the remote pointing to the main sunpy repo, i.e. <https://github.com/sunpy/sunpy.git>.  The same should be done for sunpycube and irispy. To determine what the correct remote name is, ```cd``` into the repo's directory and do
 
-```$ git remote -v```
-
-from within the repo's directory. 
+```$ git remote -v``` 
 
 ## 4. Install the Development Versions of the Repos
 ```$ cd ~/github_repos/sunpy_dev```  

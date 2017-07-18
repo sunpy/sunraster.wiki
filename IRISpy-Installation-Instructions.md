@@ -35,9 +35,7 @@ assuming that master is the remote pointing to the main sunpy repo, i.e. https:/
 
 ```$ git remote -v```
 
-from within the repo's directory.
-
-```$ git pull origin master```  
+from within the repo's directory. 
 
 ## 4. Install the Development Versions of the Repos
 ```$ cd ~/github_repos/sunpy_dev```  

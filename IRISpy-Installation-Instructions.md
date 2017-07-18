@@ -26,7 +26,7 @@ First we will create a directory to hold the repos.  The repos are not required 
 ```$ git clone https://github.com/sunpy/cube.git sunpycube_dev```  
 ```$ git clone https://github.com/sunpy/irispy.git irispy_dev```
 
-If you already have these repos clones either, make sure they are up-to-date but by pulling the latest version of the master branches.  For example, for sunpy, do:
+If you already have these repos cloned, make sure they are up-to-date but by pulling the latest version of the master branches.  For example, for sunpy, do:
 
 ```$ cd ~/github_repos/sunpy_dev```  
 ```$ git pull origin master```

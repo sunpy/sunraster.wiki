@@ -4,7 +4,7 @@ This page outlines how to install the development version of IRISpy.  IRISpy cur
 ## 1. Create Conda Environment: irispy-dev
 From command line in any directory, do:
 
-```$ conda config --add channels conda-forge```  
+```$ conda config --append channels conda-forge```  
 ```$ conda create -n irispy-dev sunpy hypothesis pytest-mock pip sphinx coverage ipython jupyter```  
 ```$ source activate irispy-dev```
 

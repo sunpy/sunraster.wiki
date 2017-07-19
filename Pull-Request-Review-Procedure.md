@@ -1,6 +1,6 @@
 This document describes the procedure that the people in the irispy-maintainters group must follow when merging a pull request. If in any doubt about merging a pull request, the correct course of action is to contact the Lead Developer / Executive Director and ask.
 
-#Fundamental Components of a Pull Request
+# Fundamental Components of a Pull Request
 
 Each pull request *must* meet the following criteria before it is considered for merge:
 
@@ -9,7 +9,7 @@ Each pull request *must* meet the following criteria before it is considered for
 * The test coverage **ABSOLUTELY** must not decrease, and for new features should be close to 100%.
 * All code must be properly documented. Each function and each class must have an associated doc string in the correct format.
 
-#Review Process
+# Review Process
 
 Before the 'merge' button is clicked the following criteria must be met:
 
@@ -19,7 +19,7 @@ Before the 'merge' button is clicked the following criteria must be met:
 
 It is important that approval for merging the PR is done on the comment thread, as this becomes part of the 'permanent record'.
 
-#IRISpy GitHub Groups
+# IRISpy GitHub Groups
 
 ## IRISpy Maintainers
 This is the group of people who have push access to the main IRISpy repos. The membership of this group shall generally be made up of people who have demonstrated themselves to be active and trustworthy contributors to the project.

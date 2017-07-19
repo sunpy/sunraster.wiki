@@ -6,7 +6,7 @@ From command line in any directory, do:
 
 ```$ conda config --append channels conda-forge```  
 ```$ conda create -n irispy-dev sunpy hypothesis pytest-mock pip sphinx coverage ipython jupyter```  
-```$ source activate irispy-dev```
+```$ source activate irispy-dev``` on windows this is ```$ activate irispy-dev```
 
 The first line opens a conda channel so that sunpy and its dependencies can be installed.  The second line creates the irispy-dev conda environment with a list of dependencies.  The final line activates, or puts us into the new enviroment.
 

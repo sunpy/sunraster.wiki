@@ -1,5 +1,5 @@
 # Development Version
-This page outlines how to install the development version of IRISpy.  IRISpy currently relies the development versions of two other repositories (repos), [sunpycube](https://github.com/sunpy/cube) and [sunpy](https://github.com/sunpy/sunpy).  To install these packages, their dependencies and IRISpy itself we will use a combination of conda, conda environments, pip and git.  We will assume these are all installed on your current system.
+This page outlines how to install the development version of IRISpy.  IRISpy currently relies the development versions of two other repositories (repos), [sunpycube](https://github.com/sunpy/cube) and [sunpy](https://github.com/sunpy/sunpy).  To install these packages, their dependencies and IRISpy itself we will use a combination of conda, conda environments, pip and git.  We will assume these are all installed on your current system.  It also requires Python 3.  Python 2 is not supported.
 
 ## 1. Create Conda Environment: irispy-dev
 From command line in any directory, do:

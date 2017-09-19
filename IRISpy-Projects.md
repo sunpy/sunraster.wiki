@@ -1,0 +1,6 @@
+This document outlines some projects for those getting familiar with IRISpy as a way for simultaneously learning and contributing.
+
+1. Add ability to retrieve time_dependent response function via ```iris_tools.get_iris_response``` based on user defined time.
+2. Rewrite ```_calculate_orbital_wavelength_calibration``` for current implementation of ```IRISSpectrograph``` which now relies on ```ndcube``` rather than ```xarray```.  Then a wrapper method must be written for ```IRISSpectrograph``` which calls this function and takes care of the necessary housekeeping.
+3. Contribute to SunPy's ```imageanimator``` module used by ```NDCube.plot()```.  The ability to select the units in which the axes are displayed must be added as well as some method to ensure (reasonably well) that the tick labels are sensibly spaced and are readable.
+4. Improve test coverage for ```irispy.spectrograph``` and ```iris.spectrogram``` modules.

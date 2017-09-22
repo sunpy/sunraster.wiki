@@ -4,3 +4,4 @@ This document outlines some projects for those getting familiar with IRISpy as a
 2. Rewrite ```_calculate_orbital_wavelength_calibration``` for current implementation of ```IRISSpectrograph``` which now relies on ```ndcube``` rather than ```xarray```.  Then a wrapper method must be written for ```IRISSpectrograph``` which calls this function and takes care of the necessary housekeeping.
 3. Contribute to SunPy's ```imageanimator``` module used by ```NDCube.plot()```.  The ability to select the units in which the axes are displayed must be added.
 4. Improve test coverage for ```irispy.spectrograph``` and ```iris.spectrogram``` modules.
+5. Write a new version of SJICube subclassed from NDCube.

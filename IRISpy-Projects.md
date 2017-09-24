@@ -6,3 +6,4 @@ This document outlines some projects for those getting familiar with IRISpy as a
 4. Improve test coverage for ```irispy.spectrograph``` and ```iris.iris_tools``` modules.
 5. Write a new version of SJICube subclassed from NDCube.
 6. Create method in NDCube and NDCubeSequence to manually change pointing by editing WCS object.
+7. Put examples into docstrings.

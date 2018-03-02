@@ -1,5 +1,5 @@
 * [Home](https://github.com/sunpy/irispy/wiki/Minutes-IRISpy-Telecon-13-March-2017)
-* [IRISpy Installation Instructions] (https://github.com/sunpy/irispy/wiki/IRISpy-Installation-Instructions)
+* [IRISpy Installation Instructions](https://github.com/sunpy/irispy/wiki/IRISpy-Installation-Instructions)
 * [Developer Standards](https://github.com/sunpy/irispy/wiki/Developer-Standards)
 * [Pull Request Review Procedure](https://github.com/sunpy/irispy/wiki/Pull-Request-Review-Procedure)
 * [Minutes IRISpy Telecons](https://github.com/sunpy/irispy/wiki/IRISpy-Telecon-Minutes)
